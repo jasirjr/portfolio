@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body { @apply bg-cream font-sans text-forest antialiased; }
+::selection { background: #606C38; color: #FEFAE0; }
+
+@layer components {
+  .section { @apply mx-auto max-w-6xl px-5 py-20 sm:px-8 md:py-28; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-olive; }
+  .btn-primary { @apply bg-forest text-cream hover:bg-olive; }
+  .btn-outline { @apply border border-forest/30 text-forest hover:border-olive hover:bg-olive hover:text-white; }
+  .card { @apply rounded-2xl border border-forest/10 bg-white; }
+  .badge { @apply inline-flex items-center gap-1.5 rounded-full border border-olive/25 bg-neutral px-3 py-1 text-xs font-medium text-forest; }
+}
+
+/* Scroll reveal */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; transition-delay: var(--d, 0ms); }
+.reveal.is-in { opacity: 1; transform: none; }
+
+@keyframes caret { 50% { opacity: 0; } }
+.caret { animation: caret 1s steps(1) infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .caret { animation: none; }
+  * { transition-duration: .01ms !important; }
+}
