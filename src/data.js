@@ -1,6 +1,6 @@
 export const profile = {
   name: 'JASIR A',
-  title: 'Software Engineer | Full Stack Developer',
+  title: 'Software Engineer | Full Stack Developer | Frontend Developer',
   location: 'Tamil Nadu, India',
   email: 'jasyjr7@gmail.com',
   phone: '+91 7708884453',
@@ -86,9 +86,18 @@ export const achievements = [
   { icon: 'Rocket', big: 'Full cycle', label: 'Delivery', text: 'Development, testing, documentation, Docker packaging, and Linux deployment.' },
 ]
 
-export const education = {
-  degree: 'Master of Computer Applications (MCA)',
-  school: 'MEASI Institute of Information Technology',
-  place: 'Royapettah, Chennai',
-  year: '2025',
-}
+export const education = [
+  
+  {
+    degree: 'Bachelor of Computer Applications (BCA)',
+    school: 'The New College',
+    place: 'Royapettah, Chennai',
+    year: '2020 – 2023',
+  },
+  {
+    degree: 'Master of Computer Applications (MCA)',
+    school: 'MEASI Institute of Information Technology',
+    place: 'Royapettah, Chennai',
+    year: '2023 – 2025',
+  },
+]
