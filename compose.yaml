@@ -1,0 +1,14 @@
+
+services:
+  portfolio:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: jasirjr-portfolio:latest
+    container_name: jasirjr-portfolio
+
+    ports:
+      - "4173:80"
+
+    restart: unless-stopped
